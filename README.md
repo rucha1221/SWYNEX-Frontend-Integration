@@ -1,16 +1,49 @@
-# React + Vite
+# SWYNEX – Frontend Integration
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+Frontend integration of a full-stack application using React, connecting the frontend with backend APIs.
 
-Currently, two official plugins are available:
+## Features
+- User authentication (Signup & Login)
+- Create, view, edit and delete notes
+- Backend API integration
+- Loading indicators for better user experience
+- Responsive user interface
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React.js
+- Material UI
+- Node.js
+- Express.js
+- MongoDB
 
-## React Compiler
+## Installation & Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/rucha1221/SWYNEX-Frontend-Integration.git
+   ```
 
-## Expanding the ESLint configuration
+2. Navigate to the project folder:
+   ```bash
+   cd SWYNEX-Frontend-Integration
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## API Documentation
+
+For detailed API endpoints and documentation, refer to the [Task 1 Repository](https://github.com/rucha1221/SWYNEX-Project-Architecture.git).
+
+## Internship
+**Company:** SWYNEX Technologies
+**Task:** Task 3 – Frontend Integration
+>>>>>>> ba733758334f4b1419d223e6d175cd4ab9f16d10
