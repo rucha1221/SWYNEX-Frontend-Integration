@@ -1,4 +1,3 @@
-import './App.css'
 import Landing from './Landing/Landing'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Signup from './Signup/signup'
