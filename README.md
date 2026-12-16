@@ -46,4 +46,3 @@ For detailed API endpoints and documentation, refer to the [Task 1 Repository](h
 ## Internship
 **Company:** SWYNEX Technologies
 **Task:** Task 3 – Frontend Integration
->>>>>>> ba733758334f4b1419d223e6d175cd4ab9f16d10
