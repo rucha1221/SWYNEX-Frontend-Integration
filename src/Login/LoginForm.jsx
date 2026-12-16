@@ -62,7 +62,7 @@ export default function LoginForm() {
 
                     <div className="form-group">
                         <label>Password</label>
-                        <TextField placeholder="Create a password" type="password" fullWidth name="password" value={formData.password} onChange={handleChange} size="small" required />
+                        <TextField placeholder="Enter your password" type="password" fullWidth name="password" value={formData.password} onChange={handleChange} size="small" required />
                     </div>
 
                     <Button variant="contained" type="submit" disabled={loading} className="signup-btn" fullWidth style={{ marginTop: "10px" }}>

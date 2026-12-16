@@ -71,20 +71,21 @@ body{
 
 .notes-grid {
     display: grid;
-    grid-template-columns: repeat(3, 280px);
-    gap: 20px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
     padding: 10px 20px;
 }
 
 .note-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 180px;
+    box-sizing: border-box;
+    padding: 20px;
     background-color: #fff;
     border: 1px solid #eeeaf5;
     border-left: 4px solid #7651D6;
     border-radius: 12px;
-    padding: 20px;
-    width: 250px;
-    min-height: 130px;
-    padding: 20px;
     box-shadow: 0 4px 15px rgba(40, 25, 80, 0.06);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
     cursor: pointer;
@@ -139,25 +140,30 @@ body{
     color: #6240BD;
 }
 
-@media (max-width: 900px) {
+/* Smaller desktops and laptops */
+@media (max-width: 1200px) {
     .notes-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 }
 
+/* Tablets */
+@media (max-width: 900px) {
+    .notes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
 @media (max-width: 600px) {
     .notes-grid {
         grid-template-columns: 1fr;
     }
-
-    .note-card {
-        padding: 16px;
-    }
 }
 
 .create-note-box {
-    width: 270px;
-    min-height: 130px;
+    width: 100%;
+    min-height: 180px;
     box-sizing: border-box;
     border: 2px dashed #c8b8ef;
     border-radius: 12px;
