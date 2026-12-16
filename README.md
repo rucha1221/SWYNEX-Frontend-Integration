@@ -7,6 +7,7 @@ Frontend integration of a full-stack application using React, connecting the fro
 - User authentication (Signup & Login)
 - Create, view, edit and delete notes
 - Backend API integration
+- Loading indicators for better user experience
 - Responsive user interface
 
 ## Tech Stack
