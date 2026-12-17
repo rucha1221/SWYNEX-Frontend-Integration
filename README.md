@@ -50,22 +50,23 @@ NoteNest provides a responsive experience across mobile, tablet, and desktop dev
 ### Mobile Screenshots
 
 ### Landing Page
-![Landing Page](https://github.com/user-attachments/assets/418bce13-a3ab-4651-b824-d50a2b10e451)
+<img width="342" height="742" alt="landing page" src="https://github.com/user-attachments/assets/317d468f-7562-4cee-a2d5-341b8456f7db" />
+
 
 ### Home Page
-![Home Page](https://github.com/user-attachments/assets/7e4fe5f1-4345-4a80-ab76-88e2b19858b7)
+<img width="343" height="747" alt="home page" src="https://github.com/user-attachments/assets/8c8fc80f-e911-4ed5-89f7-bb626796a653" />
+
 
 ### Create-Note Page
-![Create Note Page](<img width="345" height="742" alt="create-note" src="https://github.com/user-attachments/assets/804fafd7-0de8-4c6f-8fc8-4b13da15f61a" />
-)
+<img width="345" height="742" alt="create note page" src="https://github.com/user-attachments/assets/29aba555-d78f-41bb-a6b2-6378089c2a02" />
 
-### View-Note Pgae
-![View Note Page](<img width="342" height="745" alt="view-note" src="https://github.com/user-attachments/assets/24c7d9e2-25d4-4c7c-8a3c-9f41ab21a476" />
-)
+
+### View-Note Page
+<img width="342" height="745" alt="view note page" src="https://github.com/user-attachments/assets/875a2fa9-cd2f-4e4e-9da9-8a1536deeb81" />
+
 
 ### Edit-Note Page
-![Edit Note Page](<img width="340" height="736" alt="edit-note" src="https://github.com/user-attachments/assets/33e30ba7-3cd2-4b5c-980d-88f6197a1b47" />
-)
+<img width="340" height="736" alt="edit note page" src="https://github.com/user-attachments/assets/3df480f0-80fc-41b5-88ed-d65f8d5548b4" />
 
 
 ## Internship
